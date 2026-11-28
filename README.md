@@ -8,7 +8,7 @@ It evaluates small Swift snippets, files, or stdin input, records useful top-lev
 
 ```bash
 brew install mint
-mint install 1amageek/swift-note
+mint install 1amageek/snote
 ```
 
 Mint links installed executables into `~/.mint/bin` by default. Add it to your shell `PATH` if `snote` is not found after installation:
@@ -26,7 +26,7 @@ echo 'export PATH="$HOME/.mint/bin:$PATH"' >> ~/.zshrc
 You can also run `snote` without linking it globally:
 
 ```bash
-mint run 1amageek/swift-note snote '1 + 2'
+mint run 1amageek/snote snote '1 + 2'
 ```
 
 ## Quick Start
@@ -137,24 +137,24 @@ The generated runner is cached under `~/.snote/cache/`. Plain snippets use a dir
 | Task | Command |
 |---|---|
 | Install Mint | `brew install mint` |
-| Install `snote` | `mint install 1amageek/swift-note` |
-| Run without global link | `mint run 1amageek/swift-note snote '1 + 2'` |
-| Show installed path | `mint which 1amageek/swift-note snote` |
+| Install `snote` | `mint install 1amageek/snote` |
+| Run without global link | `mint run 1amageek/snote snote '1 + 2'` |
+| Show installed path | `mint which 1amageek/snote snote` |
 | List installed tools | `mint list` |
-| Reinstall from the current branch or tag | `mint install 1amageek/swift-note --force` |
-| Uninstall | `mint uninstall swift-note` |
+| Reinstall from the current branch or tag | `mint install 1amageek/snote --force` |
+| Uninstall | `mint uninstall snote` |
 
 Use a version, branch, or commit by appending it to the package reference:
 
 ```bash
-mint install 1amageek/swift-note@main
-mint run 1amageek/swift-note@main snote --json '1 + 2'
+mint install 1amageek/snote@main
+mint run 1amageek/snote@main snote --json '1 + 2'
 ```
 
 For a project-local tool definition, add a `Mintfile`:
 
 ```text
-1amageek/swift-note@main
+1amageek/snote@main
 ```
 
 Then install the tools declared in that file:
